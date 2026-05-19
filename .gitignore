@@ -1,0 +1,17 @@
+node_modules/
+dist/
+
+# Claude Code
+.claude/
+
+# 환경변수 (실제 키 보호)
+.env.local
+.env.*.local
+
+# 로그
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
